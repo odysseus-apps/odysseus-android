@@ -52,8 +52,10 @@ It does not mean the app was found to be harmful.
 **If there is no such option:**
 1. Open **Google Play** and tap your **profile picture**.
 2. Tap **Play Protect**.
-3. Tap the **gear** (top corner) and turn off **Scan apps with Play Protect**.
-4. Install Odysseus, **then turn the scan back on straight away**.
+3. Tap the **gear** in the top corner.
+4. Turn off **Scan apps with Play Protect**.
+5. **Install Odysseus.**
+6. Go back to the same screen and **turn the scan on again**. Do not skip this step.
 
 On some Samsung phones the same block comes from **Auto Blocker** (Settings → Security and privacy → Auto Blocker). Use the same idea: turn it off, install, turn it back on.
 
