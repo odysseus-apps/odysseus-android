@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keys ending in _tour are the mythic first-run tour; all other wording is practical (tie / untie only). -->
+<resources>
+    <string name="iv_warning_eyebrow">Warning %1$d of %2$d</string>
+    <string name="iv_warning_title">Look away.</string>
+    <string name="iv_warning_body">This screen goes against what you chose. Breathe, then go back.</string>
+    <string name="iv_breathe_in">Breathe in…</string>
+    <string name="iv_breathe_out">…and out</string>
+    <string name="iv_suspended_eyebrow">Paused</string>
+    <string name="iv_suspended_title">This app is paused.</string>
+    <string name="iv_suspended_body">It opens again when the timer ends. Use the time for something good.</string>
+    <string name="iv_blocked_eyebrow">Blocked</string>
+    <string name="iv_blocked_title">This app is blocked.</string>
+    <string name="iv_blocked_body">You chose to keep this app closed while you are tied.</string>
+    <string name="iv_private_eyebrow">Private tab</string>
+    <string name="iv_private_title">Private tabs are not allowed.</string>
+    <string name="iv_private_body">Switch to a normal tab, or this browser will be paused.</string>
+    <string name="iv_fog_eyebrow">Hidden screen</string>
+    <string name="iv_fog_title">Odysseus can\'t see this screen.</string>
+    <string name="iv_fog_body">This app hides its screen. Going back in %1$d.</string>
+    <string name="iv_tamper_eyebrow">Not while tied</string>
+    <string name="iv_tamper_title">This would switch off Odysseus.</string>
+    <string name="iv_tamper_body">So Settings is paused for a while. Wi-Fi and Bluetooth still work from Quick Settings.</string>
+    <string name="iv_go_back">Go back</string>
+    <string name="iv_safe_waters">Go back</string>
+    <string name="iv_journal">Open journal</string>
+    <string name="iv_home">Home</string>
+</resources>

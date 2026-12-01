@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keys ending in _tour are the mythic first-run tour; all other wording is practical (tie / untie only). -->
+<resources>
+    <string name="device_admin_label">Odysseus</string>
+    <string name="device_admin_description">Prevents removing Odysseus while you are tied.\n\n⚓ Watch ID · ODY-ADMIN</string>
+    <string name="device_admin_disable_warning">Untie in Odysseus first. While you are tied, protection stays on.</string>
+</resources>

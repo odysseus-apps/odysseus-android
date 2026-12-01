@@ -1,0 +1,4 @@
+# Oppo ColorOS / OnePlus OxygenOS / realme
+rule:oplus-admin-deactivate pkg:com.coloros.settings,com.oplus.settings textcontains:"ODY-ADMIN" action:evict
+rule:oplus-admin-deactivate-text pkg:com.coloros.settings,com.oplus.settings textcontains:"Odysseus" +text~:"(deactivate|إلغاء التنشيط)" action:evict
+rule:oplus-uninstall pkg:com.oplus.packageinstaller,com.coloros.packageinstaller textcontains:"Odysseus" action:cancel_dialog

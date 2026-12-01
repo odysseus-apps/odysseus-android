@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keys ending in _tour are the mythic first-run tour; all other wording is practical (tie / untie only). -->
+<resources>
+    <string name="untie_eyebrow">Untie</string>
+    <string name="stay_bound">Stay tied</string>
+    <string name="pin_title">Enter the partner PIN.</string>
+    <string name="pin_wrong">Wrong PIN.</string>
+    <string name="pin_blocked">Too many tries. Wait a few minutes.</string>
+    <string name="unlock">Untie</string>
+    <string name="done">Done</string>
+    <string name="rope_eyebrow">Settings</string>
+    <string name="rope_settings_title">Partner PIN</string>
+    <string name="rope_untie_first">Untie first to do this.</string>
+    <string name="rope_change_pin">Change PIN</string>
+    <string name="rope_add_pin">Set PIN</string>
+    <string name="rope_current_pin">Current PIN</string>
+    <string name="rope_new_pin">New PIN (6 digits)</string>
+    <string name="rope_new_pin_again">New PIN again</string>
+    <string name="rope_pins_differ">The two new PINs differ.</string>
+    <string name="rope_pin_changed">PIN saved.</string>
+    <string name="rope_pin_invalid">The PIN must be 6 digits.</string>
+    <string name="pin_hint">Your partner enters the 6-digit PIN.</string>
+    <string name="checking">Checking…</string>
+    <string name="rope_explain">A partner PIN lets someone you trust untie you before the timer ends. It is optional: without it, the only way to untie is to wait.</string>
+    <string name="rope_tied_change">You are tied, so the current PIN is needed to change it.</string>
+    <string name="rope_untied_change">You are untied, so no current PIN is needed.</string>
+    <string name="rope_remove">Remove PIN</string>
+    <string name="rope_removed">PIN removed. Ties now end only when their timer does.</string>
+    <string name="rope_remove_tied">The PIN can be removed after untying.</string>
+    <string name="rope_none_tied">No PIN is set, so this tie ends only when its timer does. A PIN can be set after untying.</string>
+    <string name="rope_none">No PIN is set.</string>
+</resources>

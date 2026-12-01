@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- المفاتيح المنتهية بـ _tour لجولة البداية بأسلوب أسطوري؛ وباقي النصوص عملية (ربط / فك الربط فقط). -->
+<resources>
+    <string name="device_admin_label">Odysseus</string>
+    <string name="device_admin_description">يمنع حذف Odysseus وأنت مربوط.\n\n⚓ Watch ID · ODY-ADMIN</string>
+    <string name="device_admin_disable_warning">فك الربط في Odysseus أولًا. وأنت مربوط تبقى الحماية تعمل.</string>
+</resources>

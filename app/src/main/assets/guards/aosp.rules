@@ -1,0 +1,18 @@
+# Guard rules: rule:<id> pkg:<a,b> <matchers…> [+require] [-exclude] action:<evict|click|cancel_dialog>
+# While the user is tied, Odysseus stops exactly four actions. Everything else in Settings stays usable.
+# Rules whose id starts with "dns-" only apply once a filtering DNS is configured.
+
+# 1. Uninstalling Odysseus: the system uninstall dialog (also reached from the launcher or a store).
+rule:uninstall pkg:com.google.android.packageinstaller,com.android.packageinstaller,com.miui.packageinstaller textcontains:"Odysseus" action:cancel_dialog
+
+# 2. Deactivating Odysseus as device admin, including the "Deactivate & uninstall" page Settings shows on uninstall.
+#    The admin description ends with the marker ODY-ADMIN in every language; while tied this page is always the deactivate page.
+rule:admin-deactivate pkg:com.android.settings textcontains:"ODY-ADMIN" action:evict
+rule:admin-deactivate-text pkg:com.android.settings textcontains:"Odysseus" +text~:"(deactivate|إلغاء التنشيط|إلغاء تفعيل)" action:evict
+
+# 3. Turning off Odysseus's accessibility service: the "Stop Odysseus?" confirmation → press Cancel.
+rule:a11y-stop pkg:com.android.settings id:android:id/button2 +textcontains:"Odysseus" +text~:"(stop|turn off|إيقاف)" action:click
+rule:a11y-stop-legacy pkg:com.android.settings id:com.android.settings:id/permission_disable_cancel_button +textcontains:"Odysseus" action:click
+
+# 4. Changing or removing Private DNS: the Private DNS dialog (the runtime also guards the dialog showing the configured hostname).
+rule:dns-private pkg:com.android.settings text~:"^(private dns|dns الخاص|نظام أسماء النطاقات الخاص)$" +id:android:id/button1 action:cancel_dialog

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- المفاتيح المنتهية بـ _tour لجولة البداية بأسلوب أسطوري؛ وباقي النصوص عملية (ربط / فك الربط فقط). -->
+<resources>
+    <string name="untie_eyebrow">فك الربط</string>
+    <string name="stay_bound">البقاء مربوطًا</string>
+    <string name="pin_title">أدخل رمز الشريك.</string>
+    <string name="pin_wrong">رمز خاطئ.</string>
+    <string name="pin_blocked">محاولات كثيرة. انتظر بضع دقائق.</string>
+    <string name="unlock">فك الربط</string>
+    <string name="done">تم</string>
+    <string name="rope_eyebrow">الإعدادات</string>
+    <string name="rope_settings_title">رمز الشريك</string>
+    <string name="rope_untie_first">فك الربط أولًا لتفعل هذا.</string>
+    <string name="rope_change_pin">تغيير الرمز</string>
+    <string name="rope_add_pin">تعيين الرمز</string>
+    <string name="rope_current_pin">الرمز الحالي</string>
+    <string name="rope_new_pin">الرمز الجديد (6 أرقام)</string>
+    <string name="rope_new_pin_again">أعد كتابة الرمز الجديد</string>
+    <string name="rope_pins_differ">الرمزان الجديدان مختلفان.</string>
+    <string name="rope_pin_changed">تم حفظ الرمز.</string>
+    <string name="rope_pin_invalid">يجب أن يكون الرمز 6 أرقام.</string>
+    <string name="pin_hint">يُدخل شريكك الرمز المكوّن من 6 أرقام.</string>
+    <string name="checking">جارٍ التحقق…</string>
+    <string name="rope_explain">رمز الشريك يتيح لشخص تثق به فك ربطك قبل انتهاء الوقت. وهو اختياري: بدونه لا طريقة لفك الربط إلا الانتظار.</string>
+    <string name="rope_tied_change">أنت مربوط، لذا يلزم الرمز الحالي لتغييره.</string>
+    <string name="rope_untied_change">أنت غير مربوط، لذا لا يلزم الرمز الحالي.</string>
+    <string name="rope_remove">حذف الرمز</string>
+    <string name="rope_removed">تم حذف الرمز. ينتهي الربط الآن فقط عند انتهاء وقته.</string>
+    <string name="rope_remove_tied">يمكن حذف الرمز بعد فك الربط.</string>
+    <string name="rope_none_tied">لا يوجد رمز، لذا ينتهي هذا الربط فقط عند انتهاء وقته. يمكن تعيين رمز بعد فك الربط.</string>
+    <string name="rope_none">لا يوجد رمز.</string>
+</resources>

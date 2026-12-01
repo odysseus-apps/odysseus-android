@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keys ending in _tour are the mythic first-run tour; all other wording is practical (tie / untie only). -->
+<resources>
+    <string name="on_watch">TIED</string>
+    <string name="untied_status">UNTIED</string>
+    <string name="days_at_sea">days protected</string>
+    <string name="calm_days">clean days</string>
+    <string name="steered_today">blocked today</string>
+    <string name="rope_pulls">tamper attempts today</string>
+    <string name="breathe">Breathe</string>
+    <string name="journal">Journal</string>
+    <string name="settings">Settings</string>
+    <string name="untie">Untie with PIN</string>
+    <string name="breathe_title">Breathe slowly.</string>
+    <string name="breathe_body">Urges rise, peak and pass. You don\'t have to act on this one.</string>
+    <string name="close">Close</string>
+    <string name="tie_again">Tie</string>
+    <string name="paused_apps">Paused apps</string>
+    <string name="session_left">left in this session</string>
+    <string name="unties_by_itself">No partner PIN: this tie ends when the timer does.</string>
+    <string name="free_title">Choose your tie.</string>
+    <string name="free_caption">A tie you choose frees you from bargaining with every urge. Tie again whenever you are ready.</string>
+    <string name="voyage">Your progress</string>
+</resources>

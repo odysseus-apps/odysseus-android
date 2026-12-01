@@ -1,0 +1,377 @@
+# English. Syntax: word | prefix* | *substring* | two words | !exception
+# Sources: Odysseus hand list; LDNOOBW "List of Dirty, Naughty, Obscene and Otherwise Bad Words" (en),
+#   https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words, CC BY 4.0,
+#   sexual terms only (89 general insults/slurs/ambiguous words removed, see tools/build_lists.py).
+
+# --- Odysseus hand list (66)
+porn*
+*pornhub*
+*xvideos*
+*xhamster*
+*xnxx*
+*redtube*
+*youporn*
+*onlyfans*
+*brazzers*
+*chaturbate*
+*stripchat*
+*livejasmin*
+*bongacams*
+*spankbang*
+*eporner*
+*rule34*
+*hentai*
+nsfw
+xxx
+sex
+sexy
+sexvideo*
+sexcam*
+nude*
+naked
+nudity
+boobs
+tits
+titties
+milf*
+camgirl*
+camboy*
+hooker*
+blowjob*
+handjob*
+deepthroat*
+cumshot*
+creampie*
+gangbang*
+threesome*
+orgy
+orgies
+bdsm
+fetish*
+erotic*
+erotica
+playboy
+stripper*
+striptease
+upskirt*
+voyeur*
+masturbat*
+fap
+fapping
+jerkoff
+horny
+lewd
+r34
+nsfw*
+!sextant
+!sexton
+!essex
+!middlesex
+!sussex
+!wessex
+!pornography-recovery
+
+# --- LDNOOBW en (303)
+2g1c
+2 girls 1 cup
+acrotomophilia
+alabama hot pocket
+alaskan pipeline
+anal
+anilingus
+anus
+assmunch
+auto erotic
+autoerotic
+babeland
+baby batter
+baby juice
+ball gag
+ball gravy
+ball kicking
+ball licking
+ball sack
+ball sucking
+bangbros
+bangbus
+bareback
+barely legal
+barenaked
+bbw
+beaver cleaver
+beaver lips
+beastiality
+bestiality
+big breasts
+big knockers
+big tits
+bimbos
+birdlock
+black cock
+blonde action
+blonde on blonde action
+blowjob
+blow job
+blow your load
+blue waffle
+blumpkin
+bondage
+boner
+boob
+booty call
+brown showers
+brunette action
+bukkake
+bulldyke
+bullet vibe
+bung hole
+bunghole
+busty
+buttcheeks
+butthole
+camel toe
+camgirl
+camslut
+camwhore
+carpet muncher
+carpetmuncher
+chocolate rosebuds
+circlejerk
+cleveland steamer
+clit
+clitoris
+clover clamps
+cock
+cocks
+coprolagnia
+coprophilia
+cornhole
+creampie
+cum
+cumming
+cumshot
+cumshots
+cunnilingus
+cunt
+daterape
+deep throat
+deepthroat
+dendrophilia
+dildo
+dingleberry
+dingleberries
+dirty pillows
+dirty sanchez
+doggie style
+doggiestyle
+doggy style
+doggystyle
+dog style
+dolcett
+dominatrix
+dommes
+donkey punch
+double dong
+double penetration
+dp action
+dry hump
+dvda
+eat my ass
+ecchi
+ejaculation
+erotic
+erotism
+felch
+fellatio
+feltch
+female squirting
+femdom
+figging
+fingerbang
+fingering
+fisting
+foot fetish
+footjob
+frotting
+fudge packer
+fudgepacker
+futanari
+gangbang
+gang bang
+gay sex
+genitals
+giant cock
+girl on top
+girls gone wild
+goatcx
+goatse
+gokkun
+golden shower
+goo girl
+grope
+group sex
+g-spot
+guro
+hand job
+handjob
+hard core
+hardcore
+hentai
+homoerotic
+hooker
+hot carl
+humping
+incest
+intercourse
+jack off
+jail bait
+jailbait
+jelly donut
+jerk off
+jizz
+juggs
+kinbaku
+kinkster
+kinky
+knobbing
+leather restraint
+leather straight jacket
+lemon party
+livesex
+lolita
+lovemaking
+make me come
+male squirting
+masturbate
+masturbating
+masturbation
+menage a trois
+milf
+missionary position
+mound of venus
+mr hands
+muff diver
+muffdiving
+nambla
+nawashi
+nimphomania
+nipple
+nipples
+nsfw images
+nude
+nutten
+nympho
+nymphomania
+octopussy
+omorashi
+one cup two girls
+one guy one jar
+orgasm
+paedophile
+panties
+panty
+pedobear
+pedophile
+pegging
+penis
+phone sex
+pissing
+piss pig
+pisspig
+pleasure chest
+pole smoker
+ponyplay
+poon
+poontang
+punany
+poop chute
+poopchute
+porn
+porno
+pornography
+prince albert piercing
+pthc
+pubes
+pussy
+queaf
+queef
+quim
+raging boner
+rectum
+reverse cowgirl
+rimjob
+rimming
+rosy palm
+rosy palm and her 5 sisters
+rusty trombone
+schlong
+scissoring
+semen
+sexcam
+sexo
+sexual
+shaved beaver
+shaved pussy
+shemale
+shibari
+shota
+shrimping
+skeet
+slut
+s&m
+smut
+snowballing
+sodomize
+sodomy
+splooge
+splooge moose
+spooge
+spread legs
+spunk
+strap on
+strapon
+strappado
+strip club
+style doggy
+suicide girls
+sultry women
+swinger
+tainted love
+tea bagging
+threesome
+throating
+thumbzilla
+titty
+topless
+tranny
+tribadism
+tub girl
+tubgirl
+tushy
+twat
+twink
+twinkie
+two girls one cup
+undressing
+upskirt
+urethra play
+urophilia
+vagina
+venus mound
+vibrator
+violet wand
+vorarephilia
+voyeur
+voyeurweb
+voyuer
+vulva
+wank
+wet dream
+whore
+worldsex
+wrapping men
+wrinkled starfish
+yaoi
+yellow showers
+yiffy
+zoophilia

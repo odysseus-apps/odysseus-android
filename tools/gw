@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Gradle wrapper. Set ODYSSEUS_GRADLE_HOME to keep Gradle's cache on another drive. Usage: tools/gw <tasks…>
+if [ -n "${ODYSSEUS_GRADLE_HOME:-}" ]; then export GRADLE_USER_HOME="$ODYSSEUS_GRADLE_HOME"; fi
+exec "$(dirname "$0")/../gradlew" "$@"

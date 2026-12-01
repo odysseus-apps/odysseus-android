@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- المفاتيح المنتهية بـ _tour لجولة البداية بأسلوب أسطوري؛ وباقي النصوص عملية (ربط / فك الربط فقط). -->
+<resources>
+    <string name="app_name">Odysseus</string>
+    <string name="settings_filter">الكشف</string>
+    <string name="settings_response">العقوبات</string>
+    <string name="settings_apps">التطبيقات</string>
+    <string name="settings_chart">المواقع والكلمات</string>
+    <string name="settings_harbor">الاقتباسات</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_rope">رمز الشريك</string>
+    <string name="settings_about">حول التطبيق</string>
+    <string name="about_title">حول Odysseus</string>
+    <string name="about_version">الإصدار %1$s</string>
+    <string name="about_idea_title">الفكرة</string>
+    <string name="about_idea">طلب أوديسيوس من بحّارته أن يربطوه بالصاري، ليسمع نداء الحوريات ويواصل طريقه إلى بيته. الرباط الذي تختاره ليس قفصًا، بل يحررك من مساومة كل رغبة. Odysseus هو هذا الرباط لهاتفك.</string>
+    <string name="about_privacy_title">الخصوصية</string>
+    <string name="about_privacy">كل شيء يبقى على هذا الهاتف. لا يملك Odysseus إذن الإنترنت، ولا حسابات ولا تحليلات. تُفحص الشاشة في الذاكرة ولا تُحفظ أبدًا.</string>
+    <string name="about_how_title">ماذا يفعل</string>
+    <string name="about_how">كشف الصور على الجهاز نفسه، وقوائم مواقع وكلمات لكل المتصفحات، وتحذيرات وإيقاف مؤقت لكل تطبيق، وحماية من إيقاف التطبيق وأنت مربوط.</string>
+    <string name="about_credits_title">المصادر والتراخيص</string>
+    <string name="about_credits">نموذج الصور: GantMan nsfw_model (ترخيص MIT)، محوّل إلى LiteRT.
+قوائم المواقع: StevenBlack hosts (ترخيص MIT).\nقوائم الكلمات: LDNOOBW (CC BY 4.0) وقوائم Odysseus المكتوبة يدويًا.\nالاقتباسات: سلسلة «فهم التعافي» للدكتور عماد رشاد عثمان على يوتيوب، وما نقله المشاهدون في التعليقات، وما نُسب إلى تعليقات على فيديوهاته.\nالرخصة: GNU GPL v3.0. برنامج حرّ؛ الشيفرة والإشعارات في github.com/odysseus-apps/odysseus-android.</string>
+</resources>

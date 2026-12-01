@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keys ending in _tour are the mythic first-run tour; all other wording is practical (tie / untie only). -->
+<resources>
+    <string name="monitor_label">Odysseus</string>
+    <string name="monitor_summary">Blocks what you chose to avoid</string>
+    <string name="monitor_description">Checks the screen on this phone only and blocks what you chose to avoid. Nothing leaves your phone.\n\n⚓ Watch ID · ODY-M4ST</string>
+    <string name="watch_channel">Protection</string>
+    <string name="watch_title">Odysseus is protecting this phone</string>
+    <string name="alert_channel">Protection stopped</string>
+    <string name="alert_title">Protection stopped</string>
+    <string name="alert_body">Tap to turn protection back on.</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- المفاتيح المنتهية بـ _tour لجولة البداية بأسلوب أسطوري؛ وباقي النصوص عملية (ربط / فك الربط فقط). -->
+<resources>
+    <string name="on_watch">مربوط</string>
+    <string name="untied_status">غير مربوط</string>
+    <string name="days_at_sea">يوم حماية</string>
+    <string name="calm_days">يوم نظيف</string>
+    <string name="steered_today">حجب اليوم</string>
+    <string name="rope_pulls">محاولات تعطيل اليوم</string>
+    <string name="breathe">تنفّس</string>
+    <string name="journal">اليوميات</string>
+    <string name="settings">الإعدادات</string>
+    <string name="untie">فك الربط بالرمز</string>
+    <string name="breathe_title">تنفّس ببطء.</string>
+    <string name="breathe_body">الرغبة ترتفع ثم تبلغ ذروتها ثم تهدأ. لست مضطرًا للاستجابة لها.</string>
+    <string name="close">إغلاق</string>
+    <string name="tie_again">اربط</string>
+    <string name="paused_apps">تطبيقات موقوفة مؤقتًا</string>
+    <string name="session_left">متبقٍ في هذه الجلسة</string>
+    <string name="unties_by_itself">لا يوجد رمز شريك: ينتهي الربط عند انتهاء الوقت.</string>
+    <string name="free_title">اختر رباطك.</string>
+    <string name="free_caption">الرباط الذي تختاره يحررك من مساومة كل رغبة. اربط من جديد متى كنت مستعدًا.</string>
+    <string name="voyage">تقدّمك</string>
+</resources>

@@ -1,0 +1,56 @@
+# Arabic. Syntax as en_core. Matching folds hamza/alef/ta marbuta forms.
+# Sources: Odysseus hand list (tools/lists/ar_core.hand.txt); LDNOOBW (ar), CC BY 4.0,
+#   without 21 medical, religious or everyday words (see tools/build_lists.py).
+
+# --- Odysseus hand list (36)
+سكس
+سكسي
+اباحي
+اباحيه
+الاباحيه
+نيك*
+منيوك*
+شرموط*
+عاهر*
+عاريه
+جنسي
+بزاز
+طيز
+كس
+زب
+قحبه
+مص
+فاضح*
+فضايح
+بورن
+بورنو
+شراميط
+عرص
+متناك*
+قحاب
+لبوه
+عاهره
+دعاره
+بورنو
+اباحيه
+نيكني
+كسمك
+سكسيه
+سكسيات
+طيزك
+بزازك
+
+# --- LDNOOBW ar (13)
+بز
+حلمة
+مفلقسة
+بظر
+عاهرة
+قضيب
+نيك
+متناك
+متناكة
+شرموطة
+خول
+قحبة
+لبوة

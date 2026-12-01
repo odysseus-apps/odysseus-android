@@ -1,0 +1,33 @@
+# Franco-Arab (Arabizi), stored as written; the tokenizer keeps digits inside words (3, 7, 9...).
+# Source: Odysseus hand list (tools/lists/ar_dialect.hand.txt).
+
+# --- Odysseus hand list (29)
+seks
+neek
+nayek
+manyak
+sharmoota
+sharmota
+kos
+zeb
+zob
+ba3bas
+mtnak
+metnak
+m3rsa
+labwa
+zebi
+zbi
+zebbi
+kahba
+ka7ba
+9a7ba
+sharmouta
+nikmok
+kess
+mnyak
+mnayek
+porno
+pornhub*
+xnxx*
+xvideos*

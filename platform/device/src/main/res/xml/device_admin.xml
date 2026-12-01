@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- No policies: the admin exists only so Android refuses to uninstall while it is active. -->
+<device-admin><uses-policies /></device-admin>

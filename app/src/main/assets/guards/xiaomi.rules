@@ -1,0 +1,2 @@
+# Xiaomi MIUI / HyperOS: uninstall from the app-management screen uses MIUI's own installer (covered in aosp.rules);
+# device admin and accessibility live in com.android.settings (covered there too).

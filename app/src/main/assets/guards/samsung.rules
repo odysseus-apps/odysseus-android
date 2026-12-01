@@ -1,0 +1,3 @@
+# Samsung One UI: accessibility lives in its own app.
+rule:samsung-a11y-stop pkg:com.samsung.accessibility id:com.samsung.accessibility:id/button2 +textcontains:"Odysseus" action:click
+rule:samsung-a11y-stop-std pkg:com.samsung.accessibility id:android:id/button2 +textcontains:"Odysseus" +text~:"(stop|turn off|إيقاف)" action:click

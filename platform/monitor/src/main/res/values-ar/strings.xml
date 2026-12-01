@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- المفاتيح المنتهية بـ _tour لجولة البداية بأسلوب أسطوري؛ وباقي النصوص عملية (ربط / فك الربط فقط). -->
+<resources>
+    <string name="monitor_label">Odysseus</string>
+    <string name="monitor_summary">يحجب ما اخترت تجنّبه</string>
+    <string name="monitor_description">يفحص الشاشة على هذا الهاتف فقط ويحجب ما اخترت تجنّبه. لا يُرسل أي شيء خارج هاتفك.\n\n⚓ Watch ID · ODY-M4ST</string>
+    <string name="watch_channel">الحماية</string>
+    <string name="watch_title">Odysseus يحمي هذا الهاتف</string>
+    <string name="alert_channel">توقف الحماية</string>
+    <string name="alert_title">توقفت الحماية</string>
+    <string name="alert_body">اضغط لإعادة تشغيل الحماية.</string>
+</resources>

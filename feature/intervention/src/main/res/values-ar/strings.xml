@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- المفاتيح المنتهية بـ _tour لجولة البداية بأسلوب أسطوري؛ وباقي النصوص عملية (ربط / فك الربط فقط). -->
+<resources>
+    <string name="iv_warning_eyebrow">تحذير %1$d من %2$d</string>
+    <string name="iv_warning_title">أبعد نظرك.</string>
+    <string name="iv_warning_body">هذه الشاشة تخالف ما اخترته. تنفّس ثم ارجع.</string>
+    <string name="iv_breathe_in">شهيق…</string>
+    <string name="iv_breathe_out">…وزفير</string>
+    <string name="iv_suspended_eyebrow">إيقاف مؤقت</string>
+    <string name="iv_suspended_title">هذا التطبيق موقوف مؤقتًا.</string>
+    <string name="iv_suspended_body">سيفتح من جديد عند انتهاء الوقت. استغل الوقت في شيء نافع.</string>
+    <string name="iv_blocked_eyebrow">محجوب</string>
+    <string name="iv_blocked_title">هذا التطبيق محجوب.</string>
+    <string name="iv_blocked_body">اخترت إبقاء هذا التطبيق مغلقًا وأنت مربوط.</string>
+    <string name="iv_private_eyebrow">تبويب خاص</string>
+    <string name="iv_private_title">التبويبات الخاصة غير مسموحة.</string>
+    <string name="iv_private_body">انتقل إلى تبويب عادي، وإلا سيتوقف هذا المتصفح مؤقتًا.</string>
+    <string name="iv_fog_eyebrow">شاشة مخفية</string>
+    <string name="iv_fog_title">لا يستطيع Odysseus رؤية هذه الشاشة.</string>
+    <string name="iv_fog_body">هذا التطبيق يخفي شاشته. الرجوع خلال %1$d.</string>
+    <string name="iv_tamper_eyebrow">ممنوع وأنت مربوط</string>
+    <string name="iv_tamper_title">هذا الإجراء يوقف Odysseus.</string>
+    <string name="iv_tamper_body">لذا أُوقفت الإعدادات مؤقتًا. الواي فاي والبلوتوث يعملان من الإعدادات السريعة.</string>
+    <string name="iv_go_back">رجوع</string>
+    <string name="iv_safe_waters">رجوع</string>
+    <string name="iv_journal">افتح اليوميات</string>
+    <string name="iv_home">الشاشة الرئيسية</string>
+</resources>

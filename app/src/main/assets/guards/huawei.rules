@@ -1,0 +1,2 @@
+# Huawei EMUI: drag-to-uninstall on the home screen.
+rule:huawei-launcher-delete pkg:com.huawei.android.launcher id:com.huawei.android.launcher:id/delete_item +textcontains:"Odysseus" action:cancel_dialog

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keys ending in _tour are the mythic first-run tour; all other wording is practical (tie / untie only). -->
+<resources>
+    <string name="app_name">Odysseus</string>
+    <string name="settings_filter">Detection</string>
+    <string name="settings_response">Penalties</string>
+    <string name="settings_apps">Apps</string>
+    <string name="settings_chart">Websites and words</string>
+    <string name="settings_harbor">Quotes</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_rope">Partner PIN</string>
+    <string name="settings_about">About</string>
+    <string name="about_title">About Odysseus</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_idea_title">The idea</string>
+    <string name="about_idea">Odysseus asked his crew to tie him to the mast, so he could hear the Sirens and still sail home. A tie you choose is not a cage: it frees you from bargaining with every urge. Odysseus is that tie for your phone.</string>
+    <string name="about_privacy_title">Privacy</string>
+    <string name="about_privacy">Everything stays on this phone. Odysseus has no internet permission, no account and no analytics. Screens are checked in memory and never saved.</string>
+    <string name="about_how_title">What it does</string>
+    <string name="about_how">On-device image detection, website and word lists for every browser, warnings and per-app pauses, and protection against being switched off while you are tied.</string>
+    <string name="about_credits_title">Credits and licences</string>
+    <string name="about_credits">Image model: GantMan nsfw_model (MIT), converted to LiteRT.
+Website lists: StevenBlack hosts (MIT).\nWord lists: LDNOOBW (CC BY 4.0) and Odysseus\'s own hand-written lists.\nQuotes: Dr. Emad Rashad Othman\'s "Understanding Recovery" series on YouTube and quotations shared in its comments, credited as comments on his videos.\nLicense: GNU GPL v3.0. Free software; source and notices at github.com/odysseus-apps/odysseus-android.</string>
+</resources>
