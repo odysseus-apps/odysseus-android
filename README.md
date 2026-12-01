@@ -50,12 +50,17 @@ It does not mean the app was found to be harmful.
 **First, try without turning anything off.** On the warning, tap **More details → Install anyway**.
 
 **If there is no such option:**
-1. Open **Google Play** and tap your **profile picture**.
-2. Tap **Play Protect**.
-3. Tap the **gear** in the top corner.
-4. Turn off **Scan apps with Play Protect**.
-5. **Install Odysseus.**
-6. Go back to the same screen and **turn the scan on again**. Do not skip this step.
+1. Open **Google Play**.
+2. Tap your **profile picture**.
+3. Tap **Play Protect**.
+4. Tap the **gear**.
+5. Turn off **Scan apps with Play Protect**.
+6. **Install Odysseus.**
+7. Open **Google Play** again.
+8. Tap your **profile picture**.
+9. Tap **Play Protect**.
+10. Tap the **gear**.
+11. **Turn the scan back on.** Do not skip this step.
 
 On some Samsung phones the same block comes from **Auto Blocker** (Settings → Security and privacy → Auto Blocker). Use the same idea: turn it off, install, turn it back on.
 
