@@ -9,7 +9,7 @@ Private, offline self-control for your Android phone.
 
 [English](README.md) · [العربية](README.ar.md)
 
-[![Download](https://img.shields.io/badge/Download-Android%20APK-000000?style=for-the-badge&logo=android&logoColor=white)](https://github.com/odysseus-apps/odysseus-android/releases/latest/download/odysseus.apk)
+[<img src="docs/images/download-en.svg" width="300" alt="Get it on GitHub: Download APK">](https://github.com/odysseus-apps/odysseus-android/releases/latest/download/odysseus.apk)
 
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 ![Android 11+](https://img.shields.io/badge/Android-11%2B-3DDC84.svg)
@@ -38,6 +38,30 @@ It is built to be **stigma-free** (the app never names what it protects you from
 Install the APK, open Odysseus, and follow the short setup. Android asks you to turn on two permissions:
 **Accessibility** (so Odysseus can see the screen on this phone) and **Device admin** (so it cannot be uninstalled while you are tied).
 On Android 13 and later you may first need **App info → ⋮ → Allow restricted settings** because the APK is installed outside a store.
+
+## If Android blocks or warns about the install
+
+<div align="center"><img src="docs/images/playprotect-en.svg" alt="Steps: open Google Play, tap Play Protect, turn off scanning, install, turn it back on" width="100%"></div>
+
+**Why it happens.** Google Play Protect scans apps that do not come from Google Play. Odysseus is installed from GitHub, and it asks for two sensitive
+permissions (**Accessibility** and **Device admin**), which are exactly what Play Protect is cautious about. So it may say *"Blocked by Play Protect"* or refuse to install.
+It does not mean the app was found to be harmful.
+
+**First, try without turning anything off.** On the warning, tap **More details → Install anyway**.
+
+**If there is no such option:**
+1. Open **Google Play** and tap your **profile picture**.
+2. Tap **Play Protect**.
+3. Tap the **gear** (top corner) and turn off **Scan apps with Play Protect**.
+4. Install Odysseus, **then turn the scan back on straight away**.
+
+On some Samsung phones the same block comes from **Auto Blocker** (Settings → Security and privacy → Auto Blocker). Use the same idea: turn it off, install, turn it back on.
+
+**Is it dangerous?** Only a little, and only for a few minutes. While the scan is off, Play Protect does not check the apps you install, so the risk is installing something harmful in that window.
+To keep it safe:
+- Download only from this repository's [Releases page]({R}/releases/latest) and check that the file's SHA-256 matches the one shown there.
+- Install nothing else while the scan is off, and turn it back on as soon as Odysseus is installed. Do not leave it off.
+- The source code is public, and Odysseus itself has no internet permission, so it cannot send anything out of your phone.
 
 ## Screenshots
 
