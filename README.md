@@ -9,7 +9,7 @@ Private, offline self-control for your Android phone.
 
 [English](README.md) · [العربية](README.ar.md)
 
-[![Download](https://img.shields.io/badge/Download-v0.1.0-000000?style=for-the-badge&logo=android&logoColor=white)](https://github.com/odysseus-apps/odysseus-android/releases/latest)
+[![Download](https://img.shields.io/badge/Download-Android%20APK-000000?style=for-the-badge&logo=android&logoColor=white)](https://github.com/odysseus-apps/odysseus-android/releases/latest/download/odysseus.apk)
 
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 ![Android 11+](https://img.shields.io/badge/Android-11%2B-3DDC84.svg)
@@ -26,16 +26,14 @@ A tie you choose while you are calm is not a cage. It frees you from bargaining 
 Odysseus is that tie for your phone. You decide the rules once, then tie yourself for a set time.
 Until the timer ends, nothing in the phone, including you at 2 a.m., can quietly undo your decision.
 
-It is built to be **stigma-free** (the app never names what it protects you from), **private** (it has no internet permission at all)
-and **honest** (it is a commitment tool, not a promise that nobody can ever remove it).
+It is built to be **stigma-free** (the app never names what it protects you from) and **private** (it has no internet permission at all).
 
 ## Download
 
 | | |
 |---|---|
-| **Latest release** | [**Odysseus 0.1.0** (APK)](https://github.com/odysseus-apps/odysseus-android/releases/latest) |
+| **Latest release** | [**Download Odysseus (APK)**](https://github.com/odysseus-apps/odysseus-android/releases/latest/download/odysseus.apk) |
 | Requirements | Android 11 or newer |
-| Verify | SHA-256 is published with each release; the APK is signed with the project key |
 
 Install the APK, open Odysseus, and follow the short setup. Android asks you to turn on two permissions:
 **Accessibility** (so Odysseus can see the screen on this phone) and **Device admin** (so it cannot be uninstalled while you are tied).
@@ -95,11 +93,6 @@ The interface is available in **English and Arabic** (right-to-left). See the [A
 - **No account, no analytics, no ads.**
 - Settings are encrypted on the device (AES-256-GCM through Tink) and the activity log uses SQLCipher.
 - Odysseus only stores what it needs to enforce your choices, and only on this phone.
-
-## Honest limits
-
-Odysseus protects against impulse, not against a determined effort: a factory reset, ADB, or Android's **Force stop** and **Clear storage** screens
-can still end it. The point is to make the impulsive moment pass, not to build a prison. If you need stronger guarantees, ask your partner to hold the PIN and keep the phone's developer options off.
 
 ## Build from source
 
