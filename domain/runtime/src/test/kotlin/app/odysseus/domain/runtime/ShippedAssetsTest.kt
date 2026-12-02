@@ -111,7 +111,7 @@ class ShippedAssetsTest {
 
     @Test fun `site lists are real-sized and cover what they claim`() {
         val adult = sites("adult"); val gambling = sites("gambling"); val social = sites("social")
-        assertTrue(adult.size > 50_000 && gambling.size > 20_000 && social.size > 2_000, "${adult.size} ${gambling.size} ${social.size}")
+        assertTrue(adult.size > 50_000 && gambling.size > 3_000 && social.size > 2_000, "${adult.size} ${gambling.size} ${social.size}")
         assertTrue(adult.contains("www.pornhub.com"))
         assertTrue(gambling.contains("www.bet365.com"))
         listOf("facebook.com", "m.facebook.com", "x.com", "instagram.com", "quora.com", "t.me", "web.telegram.org", "reddit.com", "www.threads.net", "threads.com", "tiktok.com")

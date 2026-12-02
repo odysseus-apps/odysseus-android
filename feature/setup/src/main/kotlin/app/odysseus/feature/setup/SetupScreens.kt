@@ -158,7 +158,7 @@ private fun Filter(vm: SetupViewModel, eyebrow: String?, message: String?, prima
         Toggle(stringResource(R.string.filter_explicit), checked = true, enabled = false) {}
         Toggle(stringResource(R.string.filter_revealing), c.detection.revealing) { v -> vm.edit { it.copy(detection = it.detection.copy(revealing = v)) } }
         Toggle(stringResource(R.string.filter_borderline), c.detection.borderline) { v -> vm.edit { it.copy(detection = it.detection.copy(borderline = v)) } }
-        Toggle(stringResource(R.string.filter_test), c.detection.testMode) { v -> vm.edit { it.copy(detection = it.detection.copy(testMode = v)) } }
+        DebugToggles(vm)
     }
 }
 

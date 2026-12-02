@@ -43,12 +43,16 @@ class ScreenCapture(private val service: AccessibilityService, private val execu
 }
 
 object Crops {
-    /** Full frame, top half and bottom half, each scaled to [size]×[size]. Small images in feeds survive this. */
+    /**
+     * Three square tiles along the long side (start, middle, end), each scaled to [size]×[size].
+     * Squares keep the picture's proportions: squashing a wide strip (the half of a landscape video frame) distorts faces
+     * and skin and made the classifier see explicit content in ordinary videos. Tiles overlap on tall and wide screens,
+     * so every part of the screen is covered and small images in feeds survive.
+     */
     fun of(frame: Bitmap, size: Int): List<Bitmap> {
-        val h = frame.height; val w = frame.width
-        return listOf(Rect(0, 0, w, h), Rect(0, 0, w, h / 2), Rect(0, h / 2, w, h)).map { r ->
-            Bitmap.createScaledBitmap(Bitmap.createBitmap(frame, r.left, r.top, r.width(), r.height()), size, size, true)
-        }
+        val w = frame.width; val h = frame.height; val s = minOf(w, h)
+        val rects = if (h >= w) listOf(0, (h - s) / 2, h - s).map { Rect(0, it, s, it + s) } else listOf(0, (w - s) / 2, w - s).map { Rect(it, 0, it + s, s) }
+        return rects.map { r -> Bitmap.createScaledBitmap(Bitmap.createBitmap(frame, r.left, r.top, s, s), size, size, true) }
     }
 
     /** Share (0–1) of pure-black pixels in the app area, skipping status and navigation bars. */

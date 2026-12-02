@@ -73,6 +73,8 @@ class SetupViewModel @Inject constructor(
     /** Tighten freely; loosening while bound is refused and the draft is reset to what is stored. */
     suspend fun save(): SaveOutcome {
         val current = config.get()
+        // Release builds have no test mode: it can never be saved as on.
+        if (!DebugOptions.ENABLED && draft.value.detection.testMode) draft.update { it.copy(detection = it.detection.copy(testMode = false)) }
         return when (val r = PolicyGate.apply(current, draft.value, commitment.get().isBound)) {
             is GateResult.Applied -> {
                 config.update { r.config }

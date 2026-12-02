@@ -48,7 +48,6 @@
     <string name="filter_explicit">Explicit content (always on)</string>
     <string name="filter_revealing">Revealing clothing</string>
     <string name="filter_borderline">Borderline</string>
-    <string name="filter_test">Test mode: cartoons count, to check it works</string>
     <string name="response_title">Penalties</string>
     <string name="response_warnings">Warnings before an app is paused</string>
     <string name="response_anchor">Pause the app for</string>

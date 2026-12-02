@@ -84,7 +84,7 @@ class ProtectionRuntime(
     private suspend fun capture(e: ScreenEvent) {
         val config = stores.config.get(); val now = clock.now()
         val web = webFilter(config)
-        if (e.isSystemSurface) return
+        if (e.isSystemSurface || web.isAllowed(e.tree)) return
         val urlBar = assets.browsers.addressBar(e.tree.nodes())
         when (val r = vision.look(e.tree.root, urlBar)) {
             is VisionResult.Unavailable -> Unit

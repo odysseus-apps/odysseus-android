@@ -16,8 +16,8 @@ android {
         applicationId = "app.odysseus"
         minSdk = 30
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.1.1"
     }
     // Release signing comes from a properties file kept outside the repository (ODYSSEUS_SIGNING, or ~/.odysseus-signing.properties).
     val signingFile = file(System.getenv("ODYSSEUS_SIGNING") ?: "${System.getProperty("user.home")}/.odysseus-signing.properties")

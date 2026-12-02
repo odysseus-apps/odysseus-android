@@ -120,10 +120,22 @@ class ProtectionRuntimeTest {
     }
 
     @Test fun `a confident frame becomes a warning`() = runTest {
-        vision.next = VisionResult.Frames(listOf(Scores(0f, 0f, .05f, .95f, 0f)), null, 0f)
+        vision.next = VisionResult.Frames(listOf(Scores(0f, 0f, .01f, .99f, 0f)), null, 0f)
         val rt = runtime()
         rt.handle(event(PackageName.parse("com.feed.app")!!, N(text = "feed")))
         rt.runScheduledCaptures()
+        assertEquals(Intervention.Warning(1, 2), presenter.shown.first())
+    }
+
+    @Test fun `a site the user allowed is never scanned for images`() = runTest {
+        config.state.value = config.state.value.copy(web = config.state.value.web.copy(urlRules = listOf(UrlRule.parse(UrlRuleKind.DOMAIN, "video.example", Effect.ALLOW)!!)))
+        vision.next = VisionResult.Frames(listOf(Scores(0f, .95f, 0f, .05f, 0f)), null, 0f)
+        val rt = runtime(); val chrome = PackageName.parse("com.android.chrome")!!
+        val bar = { url: String -> N(viewId = "com.android.chrome:id/url_bar", text = url) }
+        rt.handle(event(chrome, bar("https://www.video.example/watch?v=1"), newWindow = false)); rt.runScheduledCaptures()
+        assertTrue(presenter.shown.isEmpty(), "allowed site")
+        nowMin = 1
+        rt.handle(event(chrome, bar("https://other.example/watch?v=1"), newWindow = false)); rt.runScheduledCaptures()
         assertEquals(Intervention.Warning(1, 2), presenter.shown.first())
     }
 

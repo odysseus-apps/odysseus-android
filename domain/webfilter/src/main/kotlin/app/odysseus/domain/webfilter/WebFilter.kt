@@ -21,6 +21,12 @@ class WebFilter(config: WebFilterConfig, lists: Map<BuiltInList, KeywordList>, p
     /** True when the window shows an address bar, i.e. it is a browser. */
     fun isBrowser(tree: UiTree) = browsers.addressBar(tree.nodes()) != null
 
+    /** True when the browser is showing a page the user explicitly allowed: such pages are not scanned at all. */
+    fun isAllowed(tree: UiTree): Boolean {
+        val url = browsers.addressBar(tree.nodes())?.text?.let(Address::parse) ?: return false
+        return allow.any { it(url) }
+    }
+
     fun evaluate(tree: UiTree, darkTheme: Boolean, toolbarLuminance: Float? = null): Finding? {
         val nodes = tree.nodes()
         val bar = browsers.addressBar(nodes) ?: return null
