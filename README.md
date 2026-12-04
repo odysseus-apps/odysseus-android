@@ -100,6 +100,7 @@ The interface is available in **English and Arabic** (right-to-left). See the [A
 **Detection, all on the device**
 - An image classifier checks the screen for explicit content, and optionally revealing or borderline content.
   Frames are processed in memory and never saved or sent anywhere.
+- **Allowed sites are not scanned.** A site you allow is skipped by the image check as well as by the website and word checks.
 - **Websites in every browser.** Odysseus reads the address bar, so it works with Chrome, Firefox, Brave, Cromite and other browsers
   without a per-browser list. It blocks by **website lists** (adult, gambling, social media), **word lists** (English, Arabic, Franco-Arab) and your own allow and block rules.
 - **Private and incognito tabs** are detected and warned about.

@@ -48,7 +48,6 @@
     <string name="filter_explicit">المحتوى الفاضح (مفعّل دائمًا)</string>
     <string name="filter_revealing">الملابس الكاشفة</string>
     <string name="filter_borderline">المحتوى الحدّي</string>
-    <string name="filter_test">وضع الاختبار: الرسوم الكرتونية تُحتسب للتأكد من أنه يعمل</string>
     <string name="response_title">العقوبات</string>
     <string name="response_warnings">عدد التحذيرات قبل إيقاف التطبيق</string>
     <string name="response_anchor">مدة إيقاف التطبيق</string>
