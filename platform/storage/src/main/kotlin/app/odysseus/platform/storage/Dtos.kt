@@ -62,9 +62,14 @@ object ConfigMapper {
 }
 
 @Serializable data class PinDto(val hash: String, val salt: String, val iterations: Int)
+@Serializable data class PartnerDto(
+    val secret: String, val lastStep: Long = -1, val maxWallMs: Long = 0,
+    val anchorWallMs: Long? = null, val anchorMono: Long = 0, val anchorBoot: String = "",
+)
 @Serializable data class CommitmentDto(
     val state: String = "SETUP", val countdown: CountdownDto? = null, val pin: PinDto? = null,
     val failures: Int = 0, val blocked: CountdownDto? = null, val boundSinceEpochDay: Long? = null,
+    val partner: PartnerDto? = null,
 )
 
 @OptIn(kotlin.io.encoding.ExperimentalEncodingApi::class)
@@ -77,7 +82,8 @@ object CommitmentMapper {
             CommitmentState.Unlocked -> "UNLOCKED" to null
         }
         val pin = c.partnerPin?.let { PinDto(b64.encode(it.hash), b64.encode(it.salt), it.iterations) }
-        return CommitmentDto(name, cd, pin, c.pinThrottle.failures, c.pinThrottle.blocked?.dto(), c.boundSince?.toEpochDay())
+        val partner = c.partner?.let { p -> PartnerDto(b64.encode(p.secret), p.lastStep, p.maxWallMs, p.anchor?.wallMs, p.anchor?.mono?.millis ?: 0, p.anchor?.boot?.value ?: "") }
+        return CommitmentDto(name, cd, pin, c.pinThrottle.failures, c.pinThrottle.blocked?.dto(), c.boundSince?.toEpochDay(), partner)
     }
 
     fun toDomain(d: CommitmentDto): Commitment {
@@ -88,7 +94,8 @@ object CommitmentMapper {
             else -> CommitmentState.Locked(d.countdown?.domain() ?: Countdown(24.hours, MonoInstant(0), BootId("migrated")))
         }
         val pin = d.pin?.let { PinCredential(b64.decode(it.hash), b64.decode(it.salt), it.iterations) }
-        return Commitment(state, pin, PinThrottle(d.failures, d.blocked?.domain()), d.boundSinceEpochDay?.let(LocalDate::ofEpochDay))
+        val partner = d.partner?.let { p -> PartnerLink(b64.decode(p.secret), p.lastStep, p.maxWallMs, p.anchorWallMs?.let { TimeAnchor(it, MonoInstant(p.anchorMono), BootId(p.anchorBoot)) }) }
+        return Commitment(state, pin, PinThrottle(d.failures, d.blocked?.domain()), d.boundSinceEpochDay?.let(LocalDate::ofEpochDay), partner)
     }
 }
 
@@ -109,4 +116,14 @@ object EnforcementMapper {
         d.unobservableWarned.mapNotNull(PackageName::parse).toSet(),
         d.suspensions.mapNotNull { (k, v) -> PackageName.parse(k)?.let { it to v.domain() } }.toMap(),
     )
+}
+
+@Serializable data class GuardianEntryDto(val id: String, val name: String, val secret: String, val pin: PinDto, val createdAtMs: Long)
+@Serializable data class GuardianDto(val entries: List<GuardianEntryDto> = emptyList())
+
+@OptIn(kotlin.io.encoding.ExperimentalEncodingApi::class)
+object GuardianMapper {
+    private val b64 = kotlin.io.encoding.Base64
+    fun toDto(g: GuardianBook) = GuardianDto(g.entries.map { GuardianEntryDto(it.id, it.name, b64.encode(it.secret), PinDto(b64.encode(it.pin.hash), b64.encode(it.pin.salt), it.pin.iterations), it.createdAtMs) })
+    fun toDomain(d: GuardianDto) = GuardianBook(d.entries.map { GuardianEntry(it.id, it.name, b64.decode(it.secret), PinCredential(b64.decode(it.pin.hash), b64.decode(it.pin.salt), it.pin.iterations), it.createdAtMs) })
 }

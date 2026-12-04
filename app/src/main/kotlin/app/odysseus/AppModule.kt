@@ -40,6 +40,7 @@ object AppModule {
     /** Every writer of the commitment goes through this store, so untying (or turning off) always clears penalties. */
     @Provides @Singleton fun commitment(s: Stores, enforcement: StateStore<EnforcementState>): StateStore<Commitment> =
         UntieClearsPenalties(s.commitment(), enforcement, LocalDate::now)
+    @Provides @Singleton fun guardian(s: Stores): StateStore<GuardianBook> = s.guardian()
     @Provides @Singleton fun enforcement(s: Stores): StateStore<EnforcementState> = s.enforcement()
     @Provides @Singleton fun quotes(s: Stores): QuoteRepository = s.quotes()
     @Provides @Singleton fun activity(s: Stores): ActivityLog = s.activity()

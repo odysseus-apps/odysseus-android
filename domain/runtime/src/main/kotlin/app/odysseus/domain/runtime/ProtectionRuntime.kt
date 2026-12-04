@@ -47,7 +47,7 @@ class ProtectionRuntime(
 
     suspend fun handle(e: ScreenEvent) {
         val now = clock.now()
-        val commitment = stores.commitment.update { CommitmentMachine.tick(it, now) }
+        val commitment = stores.commitment.update { CommitmentMachine.observeClock(CommitmentMachine.tick(it, now), clock.epochMillis(), now) }
         // Untied means free: nothing is enforced. On the moment of untying, close what is on screen and drop pending checks.
         if (!commitment.isBound) {
             if (wasBound) { presenter.dismiss(); planned.clear(); memory = EvaluatorMemory.EMPTY; blackStreak = null }

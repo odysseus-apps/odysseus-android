@@ -3,6 +3,7 @@ package app.odysseus.platform.storage
 import android.content.Context
 import app.odysseus.core.model.ActivityLog
 import app.odysseus.core.model.Commitment
+import app.odysseus.core.model.GuardianBook
 import app.odysseus.core.model.ProtectionConfig
 import app.odysseus.core.model.QuoteRepository
 import app.odysseus.core.model.StateStore
@@ -20,6 +21,9 @@ class Stores(private val context: Context) {
 
     fun commitment(): StateStore<Commitment> =
         EncryptedStore(context, "commitment", aead, CommitmentDto.serializer(), Commitment.INITIAL, CommitmentMapper::toDomain, CommitmentMapper::toDto)
+
+    fun guardian(): StateStore<GuardianBook> =
+        EncryptedStore(context, "guardian", aead, GuardianDto.serializer(), GuardianBook.EMPTY, GuardianMapper::toDomain, GuardianMapper::toDto)
 
     fun enforcement(): StateStore<EnforcementState> =
         EncryptedStore(context, "enforcement", aead, EnforcementDto.serializer(), EnforcementState.empty(LocalDate.now()), EnforcementMapper::toDomain, EnforcementMapper::toDto)
