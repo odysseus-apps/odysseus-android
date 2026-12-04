@@ -8,7 +8,7 @@
     <string name="settings_chart">المواقع والكلمات</string>
     <string name="settings_harbor">الاقتباسات</string>
     <string name="settings_language">اللغة</string>
-    <string name="settings_rope">رمز الشريك</string>
+    <string name="settings_rope">الشريك</string>
     <string name="settings_about">حول التطبيق</string>
     <string name="about_title">حول Odysseus</string>
     <string name="about_version">الإصدار %1$s</string>

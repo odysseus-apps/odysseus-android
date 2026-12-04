@@ -8,7 +8,7 @@
     <string name="settings_chart">Websites and words</string>
     <string name="settings_harbor">Quotes</string>
     <string name="settings_language">Language</string>
-    <string name="settings_rope">Partner PIN</string>
+    <string name="settings_rope">Partner</string>
     <string name="settings_about">About</string>
     <string name="about_title">About Odysseus</string>
     <string name="about_version">Version %1$s</string>

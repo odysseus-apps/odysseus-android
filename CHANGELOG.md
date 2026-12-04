@@ -3,6 +3,17 @@
 All notable changes are listed here. The project follows [Semantic Versioning](https://semver.org) and
 [Keep a Changelog](https://keepachangelog.com).
 
+## [Unreleased]
+
+### Added
+- **Partner unlock.** A partner (a "guardian", no permissions needed, any phone running Odysseus) can set a 6-digit PIN and send you one key. Onsite they type the PIN; from far away they send a 6-digit one-time code (works in any authenticator app or inside Odysseus) that works once.
+- Guardian section in Settings and on the first screen: add someone, live code, add to an authenticator app, send the pairing link or a code, check your own PIN.
+- Links on https://odysseus-apps.github.io open the app (App Links), with `odysseus://` and Share as fallbacks. Nothing acts on its own: pairing asks to confirm, a code link only fills the boxes.
+- The PIN pad is scrambled each time and these screens cannot be captured.
+
+### Changed
+- "Untie early" asks whether the partner is here (PIN) or away (code) when a partner was added by key.
+
 ## [0.1.1] - 2026-12-02
 
 ### Changed

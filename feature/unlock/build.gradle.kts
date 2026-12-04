@@ -7,6 +7,7 @@ plugins {
 dependencies {
     implementation(project(":core:designsystem"))
     implementation(project(":domain:commitment"))
+    implementation(project(":domain:partner"))
     implementation(project(":domain:activity"))
     implementation(project(":platform:device"))
     implementation(libs.hilt.android)

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guardian_entry">I guard someone</string>
+    <string name="guardian_title">Guardian</string>
+    <string name="guardian_eyebrow">Guardian</string>
+    <string name="guardian_intro">A person you guard can ask you to untie them early. You do it with a PIN when you are together, or by sending a code when you are apart.</string>
+    <string name="guardian_empty">You aren\'t guarding anyone yet.</string>
+    <string name="guardian_add">Add someone</string>
+    <string name="guardian_add_title">Who are you guarding?</string>
+    <string name="guardian_name_hint">Their name (only you see it)</string>
+    <string name="guardian_pin_hint">A 6-digit PIN you will remember</string>
+    <string name="guardian_pin_note">You will type it on their phone when you are together. Your phone keeps only a scrambled copy, so remember it. You can check it later.</string>
+    <string name="guardian_show">Show</string>
+    <string name="guardian_hide">Hide</string>
+    <string name="guardian_create">Create</string>
+    <string name="guardian_creating">Creating…</string>
+    <string name="guardian_pin_easy">Pick a PIN that\'s harder to guess.</string>
+    <string name="guardian_unlock">Unlock to see the code</string>
+    <string name="guardian_code_for">Code for %1$s</string>
+    <string name="guardian_seconds">%1$d s left. It works once.</string>
+    <string name="guardian_add_auth">Add to my authenticator app</string>
+    <string name="guardian_manual_title">Add it by hand</string>
+    <string name="guardian_manual_body">No authenticator app opened. In your authenticator app, choose to enter a setup key, and type this.</string>
+    <string name="guardian_copy">Copy setup key</string>
+    <string name="guardian_copied">Copied</string>
+    <string name="guardian_send_pair">Send to %1$s</string>
+    <string name="guardian_send_code">Send code to %1$s</string>
+    <string name="guardian_check_title">Check my PIN</string>
+    <string name="guardian_check_hint">Type the PIN you chose</string>
+    <string name="guardian_check_button">Check</string>
+    <string name="guardian_check_ok">That\'s the PIN you set.</string>
+    <string name="guardian_check_no">That isn\'t the PIN you set.</string>
+    <string name="guardian_remove">Stop guarding %1$s</string>
+    <string name="guardian_remove_confirm">Tap again to remove %1$s. Their PIN and codes will stop working.</string>
+    <string name="guardian_back">Back</string>
+    <string name="share_pair_message">Odysseus: tap the link to add me as your partner.\n%1$s\nOr copy the link, open Odysseus, then %2$s, then %3$s, then %4$s, and paste it.</string>
+    <string name="share_code_message">Your Odysseus code (valid for about a minute): %1$s\n%2$s\nOr open Odysseus, then %3$s, then %4$s, and type the code.</string>
+</resources>
