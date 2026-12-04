@@ -38,10 +38,14 @@ fun PinDots(length: Int, filled: Int, modifier: Modifier = Modifier) {
     }
 }
 
-/** Large phone-style number pad. Keeps 1-2-3 order even in right-to-left languages. */
+/** The ten digits in a random order, for a PIN pad that does not show the PIN to someone watching fingers. */
+fun shuffledDigits(random: java.security.SecureRandom = java.security.SecureRandom()): String = "0123456789".toList().shuffled(random).joinToString("")
+
+/** Large phone-style number pad. Keeps 1-2-3 order even in right-to-left languages unless [digits] says otherwise. */
 @Composable
-fun NumberPad(onDigit: (Char) -> Unit, onDelete: () -> Unit, enabled: Boolean = true, modifier: Modifier = Modifier) {
-    val rows = listOf("123", "456", "789", " 0⌫")
+fun NumberPad(onDigit: (Char) -> Unit, onDelete: () -> Unit, enabled: Boolean = true, modifier: Modifier = Modifier, digits: String = "1234567890") {
+    require(digits.length == 10 && digits.toSet().size == 10)
+    val rows = listOf(digits.substring(0, 3), digits.substring(3, 6), digits.substring(6, 9), " ${digits[9]}⌫")
     CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
         Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(12.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             rows.forEach { row ->
@@ -58,5 +62,35 @@ fun NumberPad(onDigit: (Char) -> Unit, onDelete: () -> Unit, enabled: Boolean = 
                 }
             }
         }
+    }
+}
+
+
+/** A row of boxes showing a short code as it is typed. Always left to right, like the digits themselves. */
+@Composable
+fun CodeBoxes(value: String, length: Int = 6, modifier: Modifier = Modifier) {
+    val fg = MaterialTheme.colorScheme.onBackground
+    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+        Row(modifier.fillMaxWidth().semantics { contentDescription = "${value.length} / $length" }, horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)) {
+            repeat(length) { i ->
+                Box(Modifier.size(width = 44.dp, height = 56.dp).clip(androidx.compose.foundation.shape.RoundedCornerShape(10.dp)).border(2.dp, fg, androidx.compose.foundation.shape.RoundedCornerShape(10.dp)),
+                    contentAlignment = Alignment.Center) {
+                    if (i < value.length) Text(value[i].toString(), fontSize = 26.sp, color = fg)
+                }
+            }
+        }
+    }
+}
+
+/** While this is on screen the window cannot be captured: no screenshots, screen recording or casting. */
+@Composable
+fun SecureScreen() {
+    val context = androidx.compose.ui.platform.LocalContext.current
+    androidx.compose.runtime.DisposableEffect(Unit) {
+        var c: android.content.Context = context
+        while (c is android.content.ContextWrapper && c !is android.app.Activity) c = c.baseContext
+        val window = (c as? android.app.Activity)?.window
+        window?.addFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE)
+        onDispose { window?.clearFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE) }
     }
 }

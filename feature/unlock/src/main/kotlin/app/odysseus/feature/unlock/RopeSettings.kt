@@ -30,7 +30,7 @@ import kotlinx.coroutines.launch
  * removing or adding one waits until untied. Each action ends with a clear result banner.
  */
 @Composable
-fun RopeSettingsScreen(vm: UnlockViewModel, onDone: () -> Unit) {
+fun RopeSettingsScreen(vm: UnlockViewModel, onAddPartner: () -> Unit = {}, onDone: () -> Unit) {
     val c by vm.commitment.collectAsState()
     val commitment = c ?: return
     val scope = rememberCoroutineScope()
@@ -44,6 +44,8 @@ fun RopeSettingsScreen(vm: UnlockViewModel, onDone: () -> Unit) {
         SecondaryButton(stringResource(R.string.done), onDone)
     }) {
         Body(stringResource(R.string.rope_explain))
+        if (!tied) SecondaryButton(stringResource(R.string.rope_add_partner), onAddPartner)
+        if (commitment.partner != null) Body(stringResource(R.string.rope_has_partner))
         if (tied && !hasPin) { Body(stringResource(R.string.rope_none_tied), muted = false); return@ScreenScaffold }
         Text(stringResource(if (hasPin) R.string.rope_change_pin else R.string.rope_add_pin), style = MaterialTheme.typography.titleMedium)
         if (hasPin) Body(stringResource(if (tied) R.string.rope_tied_change else R.string.rope_untied_change))

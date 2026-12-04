@@ -57,7 +57,7 @@ internal fun tourText(tour: Int, plain: Int): String = stringResource(if (LocalT
  * outcome to [onSaved], which returns to the Settings list and shows it there.
  */
 @Composable
-fun SetupStepScreen(step: SetupStep, vm: SetupViewModel, wizard: Boolean, onSaved: (SaveOutcome) -> Unit = {}, onNext: () -> Unit) {
+fun SetupStepScreen(step: SetupStep, vm: SetupViewModel, wizard: Boolean, onSaved: (SaveOutcome) -> Unit = {}, onGuardian: (() -> Unit)? = null, onNext: () -> Unit) {
     val scope = rememberCoroutineScope()
     var message by remember { mutableStateOf<String?>(null) }
     val refused = stringResource(R.string.untie_first)
@@ -69,13 +69,13 @@ fun SetupStepScreen(step: SetupStep, vm: SetupViewModel, wizard: Boolean, onSave
         when { !wizard -> onSaved(r); r == SaveOutcome.SAVED -> onNext(); else -> message = refused }
     } }
     val primary: @Composable () -> Unit = { PrimaryButton(stringResource(if (wizard) R.string.continue_ else R.string.save), save) }
-    CompositionLocalProvider(LocalTour provides wizard) { StepContent(step, vm, wizard, eyebrow, message, primary, onNext) }
+    CompositionLocalProvider(LocalTour provides wizard) { StepContent(step, vm, wizard, eyebrow, message, primary, onNext, onGuardian) }
 }
 
 @Composable
-private fun StepContent(step: SetupStep, vm: SetupViewModel, wizard: Boolean, eyebrow: String?, message: String?, primary: @Composable () -> Unit, onNext: () -> Unit) {
+private fun StepContent(step: SetupStep, vm: SetupViewModel, wizard: Boolean, eyebrow: String?, message: String?, primary: @Composable () -> Unit, onNext: () -> Unit, onGuardian: (() -> Unit)? = null) {
     when (step) {
-        SetupStep.LANGUAGE -> Language(eyebrow, wizard, onNext)
+        SetupStep.LANGUAGE -> Language(eyebrow, wizard, onNext, onGuardian)
         SetupStep.STORY -> Story(onNext)
         SetupStep.SHIP -> Ship(vm, eyebrow, onNext)
         SetupStep.FILTER -> Filter(vm, eyebrow, message, primary)
@@ -92,10 +92,11 @@ private const val ARABIC_LATIN_DIGITS = "ar-u-nu-latn"
 
 /** App language: system default (preselected), English or Arabic. Stored by AndroidX per-app locales; applying recreates the screen. */
 @Composable
-private fun Language(eyebrow: String?, wizard: Boolean, onNext: () -> Unit) {
+private fun Language(eyebrow: String?, wizard: Boolean, onNext: () -> Unit, onGuardian: (() -> Unit)? = null) {
     var selected by remember { mutableStateOf(AppCompatDelegate.getApplicationLocales().toLanguageTags().substringBefore(',').let { if (it == "ar") ARABIC_LATIN_DIGITS else it }) }
     ScreenScaffold(eyebrow, stringResource(R.string.language_title), actions = {
         PrimaryButton(stringResource(if (wizard) R.string.continue_ else R.string.done), onNext)
+        if (wizard && onGuardian != null) SecondaryButton(stringResource(R.string.guardian_link), onGuardian)
     }) {
         // Arabic with Latin digits ("-u-nu-latn"): the user chose Western 0-9 for the Arabic UI.
         Chips(listOf("" to stringResource(R.string.language_system), "en" to "English", ARABIC_LATIN_DIGITS to "العربية"), { it == selected }) { tag ->

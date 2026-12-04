@@ -135,4 +135,5 @@
     <string name="settings_bound">You are tied: you can tighten anything; loosening needs untying first.</string>
     <string name="language_title">Language</string>
     <string name="language_system">System default</string>
+    <string name="guardian_link">I\'m a guardian for someone</string>
 </resources>

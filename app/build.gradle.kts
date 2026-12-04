@@ -16,8 +16,8 @@ android {
         applicationId = "app.odysseus"
         minSdk = 30
         targetSdk = 35
-        versionCode = 2
-        versionName = "0.1.1"
+        versionCode = 3
+        versionName = "0.2.0"
     }
     // Release signing comes from a properties file kept outside the repository (ODYSSEUS_SIGNING, or ~/.odysseus-signing.properties).
     val signingFile = file(System.getenv("ODYSSEUS_SIGNING") ?: "${System.getProperty("user.home")}/.odysseus-signing.properties")
@@ -53,6 +53,7 @@ dependencies {
     testImplementation(libs.activity.compose)
     testImplementation(project(":domain:activity"))
     testImplementation(project(":feature:intervention"))
+    testImplementation(project(":domain:commitment"))
     debugImplementation(libs.compose.ui.test.manifest)
     implementation(project(":core:model"))
     implementation(project(":core:designsystem"))
@@ -67,6 +68,8 @@ dependencies {
     implementation(project(":feature:setup"))
     implementation(project(":feature:home"))
     implementation(project(":feature:unlock"))
+    implementation(project(":feature:partner"))
+    implementation(project(":domain:partner"))
     implementation(libs.core.ktx)
     implementation(libs.appcompat)
     implementation(libs.activity.compose)

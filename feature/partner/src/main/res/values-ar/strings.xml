@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guardian_entry">أنا وصيّ على شخص</string>
+    <string name="guardian_title">الوصيّ</string>
+    <string name="guardian_eyebrow">الوصيّ</string>
+    <string name="guardian_intro">من تحرسه يستطيع أن يطلب منك فكّ ربطه مبكرًا. وتفعل ذلك بالرمز السري إذا كنتما معًا، أو بإرسال رمز تحقق إذا كنتما متباعدين.</string>
+    <string name="guardian_empty">لا تحرس أحدًا بعد.</string>
+    <string name="guardian_add">إضافة شخص</string>
+    <string name="guardian_add_title">من الذي تحرسه؟</string>
+    <string name="guardian_name_hint">اسمه (لا يراه غيرك)</string>
+    <string name="guardian_pin_hint">رمز سري من 6 أرقام تحفظه</string>
+    <string name="guardian_pin_note">ستكتبه على هاتفه حين تكونان معًا. ولا يحتفظ هاتفك إلا بنسخة مشفّرة منه، فاحفظه. ويمكنك التحقق منه لاحقًا.</string>
+    <string name="guardian_show">إظهار</string>
+    <string name="guardian_hide">إخفاء</string>
+    <string name="guardian_create">إنشاء</string>
+    <string name="guardian_creating">جارٍ الإنشاء…</string>
+    <string name="guardian_pin_easy">اختر رمزًا أصعب تخمينًا.</string>
+    <string name="guardian_unlock">افتح القفل لترى الرمز</string>
+    <string name="guardian_code_for">رمز %1$s</string>
+    <string name="guardian_seconds">بقي %1$d ث. ويعمل مرة واحدة.</string>
+    <string name="guardian_add_auth">أضِف إلى تطبيق المصادقة عندي</string>
+    <string name="guardian_manual_title">أضِفه يدويًّا</string>
+    <string name="guardian_manual_body">لم يُفتح تطبيق مصادقة. في تطبيق المصادقة اختر إدخال مفتاح الإعداد، واكتب هذا.</string>
+    <string name="guardian_copy">انسخ مفتاح الإعداد</string>
+    <string name="guardian_copied">تم النسخ</string>
+    <string name="guardian_send_pair">أرسل إلى %1$s</string>
+    <string name="guardian_send_code">أرسل الرمز إلى %1$s</string>
+    <string name="guardian_check_title">تحقّق من رمزي السري</string>
+    <string name="guardian_check_hint">اكتب الرمز الذي اخترته</string>
+    <string name="guardian_check_button">تحقّق</string>
+    <string name="guardian_check_ok">هذا هو الرمز الذي وضعته.</string>
+    <string name="guardian_check_no">هذا ليس الرمز الذي وضعته.</string>
+    <string name="guardian_remove">إيقاف حراسة %1$s</string>
+    <string name="guardian_remove_confirm">اضغط مرة أخرى لإزالة %1$s. وسيتوقف رمزه السري ورموز تحققه.</string>
+    <string name="guardian_back">رجوع</string>
+    <string name="share_pair_message">أوديسيوس: اضغط على الرابط لتضيفني شريكًا لك.\n%1$s\nأو انسخ الرابط، ثم افتح أوديسيوس، ثم %2$s، ثم %3$s، ثم %4$s، والصقه.</string>
+    <string name="share_code_message">رمزك في أوديسيوس (صالح نحو دقيقة): %1$s\n%2$s\nأو افتح أوديسيوس، ثم %3$s، ثم %4$s، واكتب الرمز.</string>
+</resources>

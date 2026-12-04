@@ -135,4 +135,5 @@
     <string name="settings_bound">أنت مربوط: يمكنك تشديد أي إعداد، أما التخفيف فيحتاج فك الربط أولًا.</string>
     <string name="language_title">اللغة</string>
     <string name="language_system">لغة النظام</string>
+    <string name="guardian_link">أنا وصيّ على شخص</string>
 </resources>

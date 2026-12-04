@@ -51,10 +51,25 @@ data class PinThrottle(val failures: Int, val blocked: Countdown?) {
 }
 
 /** The partner PIN is set once and reused for every tie. */
-data class Commitment(val state: CommitmentState, val partnerPin: PinCredential?, val pinThrottle: PinThrottle, val boundSince: java.time.LocalDate? = null) {
+data class Commitment(val state: CommitmentState, val partnerPin: PinCredential?, val pinThrottle: PinThrottle, val boundSince: java.time.LocalDate? = null, val partner: PartnerLink? = null) {
     /** Relaxing changes and tamper guards depend only on this. */
     val isBound get() = state is CommitmentState.Locked
     companion object {
         val INITIAL = Commitment(CommitmentState.Setup, null, PinThrottle.CLEAR)
     }
+}
+
+/** Where the partner's clock-guard last saw wall time against the monotonic clock. */
+data class TimeAnchor(val wallMs: Long, val mono: MonoInstant, val boot: BootId)
+
+/**
+ * The one-time-code side of a paired partner: the shared secret, the last accepted 30-second step (a code works once),
+ * and the clock guard's memory. The secret is never shown.
+ */
+class PartnerLink(
+    val secret: ByteArray, val lastStep: Long = -1, val maxWallMs: Long = 0, val anchor: TimeAnchor? = null,
+) {
+    fun copy(lastStep: Long = this.lastStep, maxWallMs: Long = this.maxWallMs, anchor: TimeAnchor? = this.anchor) = PartnerLink(secret, lastStep, maxWallMs, anchor)
+    override fun equals(other: Any?) = other is PartnerLink && secret.contentEquals(other.secret) && lastStep == other.lastStep && maxWallMs == other.maxWallMs && anchor == other.anchor
+    override fun hashCode() = secret.contentHashCode()
 }
